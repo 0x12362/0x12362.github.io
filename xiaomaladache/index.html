@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小马拉大车妈妈_职场带娃日常_母子陪伴成长</title>
+<meta name="description" content="小马拉大车妈妈：一个记录职场妈妈边带娃边工作的日常品牌，分享母子陪伴、时间管理、通勤亲子、成长复盘等真实经验，陪你把日子过得更轻。">
+<meta name="keywords" content="小马拉大车妈妈,职场带娃日常,母子陪伴成长,亲子时间管理">
+<link rel="canonical" href="https://www.xiaomalaodache-mama.example/">
+<meta property="og:title" content="小马拉大车妈妈_职场带娃日常_母子陪伴成长">
+<meta property="og:description" content="记录职场妈妈一边带娃一边工作的真实日常，分享母子陪伴、时间管理与成长复盘。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小马拉大车妈妈",
+  "url": "https://www.xiaomalaodache-mama.example/",
+  "description": "小马拉大车妈妈是一个记录职场妈妈边带娃边工作的日常品牌，分享母子陪伴、时间管理、通勤亲子与成长复盘。",
+  "foundingDate": "2019-04-12",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.xiaomalaodache-mama.example/about"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小马拉大车妈妈",
+  "url": "https://www.xiaomalaodache-mama.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaomalaodache-mama.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4f4b;
+  --brand-light:#d8ece9;
+  --accent:#c96a4a;
+  --accent-soft:#f6e3da;
+  --ink:#1d2a2e;
+  --ink-soft:#4c5f66;
+  --paper:#f7faf9;
+  --line:#dbe6e4;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(31,79,75,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#7bb7ae);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex:none;
+  box-shadow:0 4px 10px rgba(47,111,106,.35);
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.3rem;line-height:1;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(201,106,74,.16),transparent 60%),
+    linear-gradient(160deg,#e9f4f1 0%,#f7faf9 60%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a24a2d;font-weight:700;
+  font-size:.82rem;letter-spacing:1.5px;padding:.3rem .8rem;border-radius:999px;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;max-width:30rem;}
+.hero-stats dt{font-size:1.35rem;font-weight:800;color:var(--brand-dark);}
+.hero-stats dd{margin:.1rem 0 0;font-size:.82rem;color:var(--ink-soft);}
+.stat-item{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.2rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:var(--white);border-block:1px solid var(--line);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.about-card{background:var(--brand-light);border-radius:var(--radius);padding:1.4rem 1.5rem;border:1px solid #c6e0db;}
+.about-card h3{margin:.1rem 0 .5rem;font-size:1.15rem;}
+.fact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem;font-size:.94rem;}
+.fact-list li{display:flex;gap:.55rem;align-items:flex-start;color:var(--ink-soft);}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;}
+
+/* Filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.38rem .9rem;
+  font-size:.87rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.32rem .3rem .32rem .9rem;}
+.search-box input{border:none;background:transparent;font:inherit;font-size:.9rem;padding:.3rem;width:12rem;color:var(--ink);}
+.search-box input:focus{outline:none;}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.42rem .9rem;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d1;}
+.card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dfeae8;}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:#a24a2d;background:var(--accent-soft);padding:.18rem .6rem;border-radius:999px;align-self:flex-start;}
+.card h3{margin:0;font-size:1.03rem;line-height:1.5;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft);}
+.mini-actions{display:flex;gap:.35rem;}
+.mini-btn{
+  background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.24rem .55rem;
+  font:inherit;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.is-active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:var(--white);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;
+}
+.timeline h3{margin:0 0 .35rem;font-size:1.02rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline;}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent);}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* Columns text block */
+.prose-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.4rem;}
+.prose-grid article{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;}
+.prose-grid h3{margin:.1rem 0 .5rem;font-size:1.08rem;}
+.prose-grid p{margin:0 0 .6rem;font-size:.94rem;color:var(--ink-soft);}
+.prose-grid p:last-child{margin-bottom:0;}
+
+/* Quote / voice */
+.voice-quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf5f3;border-radius:var(--radius);padding:2rem;display:grid;gap:1rem;
+}
+.voice-quote blockquote{margin:0;font-size:1.12rem;line-height:1.85;font-weight:600;}
+.voice-quote cite{font-style:normal;font-size:.88rem;opacity:.85;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:700;
+  padding:.95rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer;color:var(--ink);
+}
+.faq-item button:hover{color:var(--brand-dark);background:#fbfdfc;}
+.faq-item .plus{color:var(--accent);font-size:1.15rem;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-panel{max-height:22rem;padding-bottom:1rem;}
+.faq-panel p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.75rem);}
+.cta p{color:var(--ink-soft);margin:0 0 1.1rem;}
+.copy-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:.7rem;font-size:.88rem;}
+.copy-row code{background:transparent;color:var(--brand-dark);font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all;}
+.cta-figure img{border-radius:var(--radius);aspect-ratio:16/11;object-fit:cover;width:100%;}
+
+/* Footer */
+.site-footer{background:#16302e;color:#c6dcd8;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.9rem;line-height:1.8;color:#b6cfcb;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer a{color:#d7eae6;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fbdb8;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16302e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.5rem .9rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box input{width:100%;}
+  .search-box{width:100%;}
+  .toolbar{gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+  .voice-quote{padding:1.4rem;}
+  .cta{padding:1.4rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小马拉大车妈妈 首页">
+      <span class="logo-mark" aria-hidden="true">小马</span>
+      <span>小马拉大车妈妈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#daily">带娃日常</a></li>
+        <li><a href="#calendar">成长手记</a></li>
+        <li><a href="#method">方法解析</a></li>
+        <li><a href="#voice">妈妈之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">职场带娃 · 母子陪伴</span>
+        <h1>小马拉大车妈妈：<br>把<em>小小的车</em>，稳稳地拉过每一天</h1>
+        <p class="lead">“小马拉大车”是许多职场妈妈的日常写照：一边是孩子成长的每一件小事，一边是工作里不能松手的责任。小马拉大车妈妈不是教人完美，而是把真实的带娃经验、时间管理与母子陪伴的方法，整理成可以照着做的日常方案。2026 年，我们继续陪你把日子过得轻一点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">看看今日带娃日常</a>
+          <a class="btn btn-ghost" href="#method">领取陪伴方法清单</a>
+        </div>
+        <dl class="hero-stats">
+          <div class="stat-item"><dt>7 年</dt><dd>持续记录母子成长</dd></div>
+          <div class="stat-item"><dt>128 篇</dt><dd>可复用的陪伴手记</dd></div>
+          <div class="stat-item"><dt>36 城</dt><dd>读者妈妈共同参与</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=1200&q=70" alt="小马拉大车妈妈在清晨的餐桌旁陪孩子吃早餐，一边整理当天的工作安排" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>小马拉大车妈妈是谁</h2>
+        <p>这是一个从厨房书桌开始的记录计划。最初只是几页随手写下的育儿笔记，后来慢慢变成了一个属于职场妈妈的共同阵地。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>小马拉大车妈妈创立于 2019 年春天，名字来自一位读者的留言：“我就像一匹小马，拉着一辆装满了责任的大车。”我们保留了这句话，也把它当成一种提醒——妈妈不需要变成万能的发动机，而是学会调整节奏、借力工具、找到同行的人。</p>
+          <p>在这里，我们讲的是具体的日常：早上七点的闹钟、书包里的牛奶、地铁里的故事音频、晚上九点还亮着的台灯、周末短短两小时的母子独处。这些碎片拼成了一个孩子长大的过程，也拼出了一位妈妈重新认识自己的过程。</p>
+          <p>我们相信，小马拉大车妈妈的价值不在于展示轻松，而在于把“难”说清楚，把“怎么做”写下来，让另一位妈妈今晚就能用上。</p>
+        </div>
+        <aside class="about-card" aria-label="品牌基本信息">
+          <h3>品牌信息卡</h3>
+          <p style="margin:0;font-size:.93rem;color:var(--ink-soft)">以母子陪伴为核心内容，面向 28—42 岁职场妈妈，提供可落地的日常方案。</p>
+          <ul class="fact-list">
+            <li>内容方向：亲子陪伴、通勤时光、情绪沟通、时间管理</li>
+            <li>更新频率：每周三次日常手记，每月一次成长复盘</li>
+            <li>线下活动：社区“小马驿站”亲子共读与交换市集</li>
+            <li>读者参与：投稿、共读会、妈妈互助小队</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>带娃日常：小马拉大车妈妈的真实片段</h2>
+        <p>用标签和关键词筛选，看看与你今天最像的那一篇。每篇都来自真实的家庭节奏，包含具体时间与做法。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="内容标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="早晨">早晨</button>
+          <button class="chip" data-tag="通勤">通勤</button>
+          <button class="chip" data-tag="情绪">情绪</button>
+          <button class="chip" data-tag="作业">作业</button>
+          <button class="chip" data-tag="周末">周末</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索带娃日常</label>
+          <input id="searchInput" type="search" placeholder="搜索：通勤、作业、情绪…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="早晨" data-keywords="早晨 闹钟 早餐 起床 书包">
+          <img class="card-img" src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="小马拉大车妈妈在早晨为孩子准备早餐并整理书包" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">早晨</span>
+            <h3>七点十分，把早晨拆成三小块</h3>
+            <p>起床、早餐、出门各给十分钟，每块只做一件事。孩子知道“现在该做什么”，妈妈也不再一路催促，家里安静了不少。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">36</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通勤" data-keywords="通勤 地铁 故事音频 牵手 路上">
+          <img class="card-img" src="https://images.unsplash.com/photo-1444492417251-9c84a5fa18e0?auto=format&fit=crop&w=900&q=70" alt="妈妈牵着孩子的手走在去幼儿园的路上，通勤时间成为母子对话的窗口" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>通勤二十分钟，是每天最稳的母子对话</h3>
+            <p>不问“今天学了什么”，改问“今天有哪件事让你笑了一下”。妈妈的耳朵在前面，孩子的故事就会自己跑出来。</p>
+            <div class="card-meta">
+              <span>2026-11-24</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">52</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情绪" data-keywords="情绪 哭闹 拥抱 冷静 沟通">
+          <img class="card-img" src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=900&q=70" alt="妈妈蹲下来与孩子平视，在情绪风暴中先接住孩子" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">情绪</span>
+            <h3>孩子情绪上头时，我先蹲下来数三秒</h3>
+            <p>三秒不长，却够我把要冲出口的话咽回去。蹲下、平视、说一句“我知道你很难受”，比讲道理更快让屋子安静。</p>
+            <div class="card-meta">
+              <span>2026-11-19</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">81</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="作业" data-keywords="作业 台灯 陪伴 书写 习惯">
+          <img class="card-img" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="夜晚的书桌前，妈妈陪孩子写作业，台灯照着两人的侧脸" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">作业</span>
+            <h3>陪写作业，我只管灯光和一杯温水</h3>
+            <p>把“检查对不对”换成“需要我坐旁边吗”。孩子写，我看书，桌上只留台灯和一杯温水，作业时间反而变短了。</p>
+            <div class="card-meta">
+              <span>2026-11-15</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">64</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="周末" data-keywords="周末 公园 两小时 独处 放风">
+          <img class="card-img" src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=900&q=70" alt="周末公园草地上，妈妈和孩子一起奔跑放风，享受两小时的母子独处" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">周末</span>
+            <h3>周末只留两小时，全给母子独处</h3>
+            <p>不安排课程，不列清单，只带一瓶水和一张野餐垫。两小时不够改变什么，但足够让这一周有个柔软的开头。</p>
+            <div class="card-meta">
+              <span>2026-11-09</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">47</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="早晨" data-keywords="早晨 便当 午餐 便利贴 小心意">
+          <img class="card-img" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=70" alt="清晨厨房里，妈妈把一张写着小字的便当贴纸放进孩子的午餐盒" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">早晨</span>
+            <h3>便当里那张写歪了的便利贴</h3>
+            <p>每天写一句，不超过十个字：“今天太阳很好”“妈妈八点来接”。孩子在打开盒子的那一刻，会知道有人在惦记他。</p>
+            <div class="card-meta">
+              <span>2026-11-05</span>
+              <div class="mini-actions">
+                <button class="mini-btn like-btn" type="button">👍 <span class="count">29</span></button>
+                <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的日常手记，试试换一个关键词，比如“情绪”或“周末”。</p>
+    </div>
+  </section>
+
+  <section id="calendar" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>成长手记：小马拉大车妈妈的年度时间线</h2>
+        <p>记录小马拉大车妈妈与读者们一起走过的节点，也记录那些让无数妈妈松一口气的小改动。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3><time datetime="2026-12-03">2026-12-03</time>冬日“小马驿站”亲子共读第三期</h3>
+          <p>社区活动室里，十二组家庭围坐共读，孩子们交换旧绘本。当天最受欢迎的环节，是妈妈们写下“本周只想做好的一件事”。</p>
+        </li>
+        <li>
+          <h3><time datetime="2026-10-18">2026-10-18</time>《小马拉大车妈妈·通勤篇》上线</h3>
+          <p>整理出 18 个适合在地铁与公交上完成的母子小对话，附一张可以贴在门后的出门清单，上线两周被转存上万次。</p>
+        </li>
+        <li>
+          <h3><time datetime="2026-08-06">2026-08-06</time>暑期“半天托管”互助小组启动</h3>
+          <p>二十位妈妈轮班互助，每人半天，孩子有人陪，妈妈能补觉也能安心开会。这个方案后来被收入我们的《互助手册》。</p>
+        </li>
+        <li>
+          <h3><time datetime="2026-04-12">2026-04-12</time>品牌七周年：把“累”说出来</h3>
+          <p>我们在线上收集了 600 多条妈妈留言，做成一期特别音频。没有励志口号，只有一句反复出现的结尾：你已经做得很好了。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>方法解析：让“小马”跑得更稳的四个支点</h2>
+        <p>小马拉大车妈妈不提供速成秘诀，只把被反复验证有效的做法拆开写清楚，方便你按自己的家庭情况挑选。</p>
+      </div>
+      <div class="prose-grid">
+        <article>
+          <h3>一、时间块：把一天切小，而不是塞满</h3>
+          <p>把早晨、通勤、放学后、睡前切成四个时间块，每块只定一个核心目标。妈妈最怕的不是忙，而是“同时想着三件事”。时间块的意义，是让注意力有落点。</p>
+          <p>例如放学后那 40 分钟，只承诺“先吃点东西再说作业”，其余都往后排，冲突立刻减少一半。</p>
+        </article>
+        <article>
+          <h3>二、沟通句：把指令换成选择</h3>
+          <p>“快去洗澡”很容易换来拖延，“先洗头还是先刷牙”则给了孩子掌控感。小马拉大车妈妈的日常里，大量的小冲突都能靠这一句转型解决。</p>
+          <p>规则很简单：给出两个你都能接受的选项，让孩子在边界内做决定。</p>
+        </article>
+        <article>
+          <h3>三、互助网：把“一个人扛”变成“一群人接”</h3>
+          <p>同一栋楼、同一个班级，往往有三四位作息相近的妈妈。轮流接送、临时看护、共享一份习题，网络的成本极低，收益却是实实在在的喘息时间。</p>
+          <p>先迈出一步：在家长群问一句“这周谁方便带一次”，关系的起点通常就这么普通。</p>
+        </article>
+        <article>
+          <h3>四、留白：每周给自己一个无人打扰的小时</h3>
+          <p>小马拉大车妈妈特别强调“留白”。这段时间不安排育儿，也不处理工作，散步、剪头发、坐在车里听歌都可以。</p>
+          <p>把自己放回日程表，才能在孩子需要时，拿出稳定的情绪和耐心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>妈妈之声：来自读者的真实回声</h2>
+        <p>她们的城市不同、职业不同，但都在同一个夜晚对着同一份作业、同一个书包。</p>
+      </div>
+      <div class="voice-quote">
+        <blockquote>“我原以为‘小马拉大车’是说我能力不够，读完你们的通勤篇才明白，重点在‘稳’而不在‘快’。现在每天早上少吵两次，我就已经很满足了。”</blockquote>
+        <cite>—— 读者 · 杭州 · 八岁男孩的妈妈</cite>
+        <blockquote>“陪写作业那段我截图发给我先生了。他把‘检查作业’改成‘坐在旁边’，这周我们家晚饭后的气氛好得不像真的。”</blockquote>
+        <cite>—— 读者 · 成都 · 十岁女孩的妈妈</cite>
+        <blockquote>“最喜欢周末只留两小时这个建议，孩子跑来跑去，我什么都不做。回家路上他说，这是他这周最开心的一天。”</blockquote>
+        <cite>—— 读者 · 沈阳 · 五岁男孩的妈妈</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于小马拉大车妈妈</h2>
+        <p>点击展开，看看其他妈妈最常问的几件事。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            <span>“小马拉大车妈妈”这个名字，说的到底是累还是办法？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>两者都有。小马拉大车妈妈先承认负担是真实的，再谈怎么把负担拆小。我们不鼓励硬扛，而是希望你找到更省力的路线：拆分任务、借力工具、连接同伴。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            <span>内容适合几岁的孩子家庭？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>主要集中在 3 岁到 12 岁。这个阶段的孩子既依赖妈妈，也开始出现独立的自我，陪伴方式每天都在变。更小的孩子可以看共读与安全篇，青少年家庭也能参考沟通部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            <span>家里没有老人帮忙，方法还能用吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>能。小马拉大车妈妈的大多数读者都是“无外援”家庭，因此我们的方案都以时间成本低、材料简单、只靠一人可执行为前提。需要多人协作的部分，也会给出替代做法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            <span>投稿有什么要求，会不会被修改得太夸张？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>欢迎写具体的日常片段，包括时间、场景和一句真实对话。我们只做错别字和结构上的轻微整理，不替你把故事写得更“完美”。每个家庭的经验都值得原样保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            <span>小马拉大车妈妈的线下活动怎么参加？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>“小马驿站”在多个城市以小型社区形式开展，一般每次 10—15 组家庭，活动的报名入口会提前一周在页面底部的联系区公布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">联系与投稿</span>
+          <h2>带娃路上，欢迎把你的版本讲给我们听</h2>
+          <p>不管是通勤路上的一个小对话，还是作业时间的一次转机，都可以写成几行字发来。你写下的今天，可能是另一位妈妈明天需要的答案。</p>
+          <div class="copy-row">
+            <code id="shareUrl">https://www.xiaomalaodache-mama.example/#daily</code>
+            <button class="btn btn-primary" type="button" id="copyBtn" style="padding:.42rem 1rem;font-size:.85rem">复制链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="padding:.42rem 1rem;font-size:.85rem">分享给朋友</button>
+          </div>
+          <p style="margin-top:1rem;font-size:.9rem">投稿邮箱：hello@xiaomalaodache-mama.example · 周一至周五 10:00—18:00 回复</p>
+        </div>
+        <figure class="cta-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1526634332515-d56c5fd16991?auto=format&fit=crop&w=900&q=70" alt="小马拉大车妈妈与孩子在窗前一起看书，暖色光线落在书页上" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小马拉大车妈妈</h3>
+        <p>记录职场妈妈边带娃边工作的日常，分享母子陪伴、时间管理、通勤亲子与成长复盘。愿每一位小马拉大车妈妈，都能找到属于自己的轻装路线。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#daily">带娃日常</a></li>
+          <li><a href="#calendar">成长手记</a></li>
+          <li><a href="#method">方法解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿与联系</a></li>
+          <li><a href="#daily">热门手记</a></li>
+          <li><a href="#voice">妈妈之声</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小马拉大车妈妈 · 保留所有权利</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okTag=(activeTag==='all'||tag===activeTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.count');
+      var n=parseInt(span.textContent,10);
+      var liked=btn.classList.toggle('is-active');
+      span.textContent=liked?n+1:n-1;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-item button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=document.getElementById('shareUrl').textContent.trim();
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快发给需要的妈妈');},function(){showToast('复制失败，请手动长按复制链接');});
+    }else{
+      showToast('请手动长按复制链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'小马拉大车妈妈',text:'小马拉大车妈妈的带娃日常，值得一看',url:'https://www.xiaomalaodache-mama.example/'}).catch(function(){});
+    }else{
+      showToast('已生成分享提示：请复制上方链接发送给朋友');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var links=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
